@@ -1,0 +1,484 @@
+{
+  "scenes": [
+    {
+      "id": "evidence_intro",
+      "title": "最終提示",
+      "beats": [
+        {
+          "type": "system",
+          "text": "你們已經找到所有能找到的資料。"
+        },
+        {
+          "type": "system",
+          "text": "二十年前發生的事情，似乎終於有了答案。"
+        },
+        {
+          "type": "system",
+          "text": "但有一個問題，始終沒有人能夠回答。"
+        },
+        {
+          "type": "system",
+          "text": "簡以安，究竟去了哪裡？"
+        }
+      ]
+    },
+    {
+      "id": "zhou_confession",
+      "title": "周予謙坦白",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "周予謙主動出現在教室。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "我想，你們應該已經知道大部分事情了。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "其實我一直在想，如果當年有人願意站出來，事情會不會不一樣。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "玩家",
+          "text": "你當年明明知道發生什麼事，為什麼沒有阻止？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "因為我也害怕。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "我怕自己被排擠，怕大家知道我也參與其中，更怕有一天事情會追到我身上。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "所以我選擇幫忙處理那些照片和紀念冊，假裝一切都沒有發生過。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "後來你也漸漸不再提起這件事。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "我記得有一次，你問我照片是不是傳太多人了。我跟你說，大家都有份，不用想那麼多。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "我知道那句話讓你好過一點。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "玩家",
+          "text": "所以你一直知道照片是我拍的？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "嗯。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "我一直都知道。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "可是我也沒有資格指責你，因為我自己同樣做了選擇。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "我不知道以安後來去了哪裡，也不知道那天晚上到底發生了什麼。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "周予謙",
+          "text": "我只知道，我們都欠她一個交代。"
+        }
+      ]
+    },
+    {
+      "id": "protagonist_memory",
+      "title": "主角想起自己的責任",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "玩家再次檢查紙袋中的記憶卡。"
+        },
+        {
+          "type": "system",
+          "text": "讀取成功。"
+        },
+        {
+          "type": "system",
+          "text": "發現多張拍攝於 2006 年的照片。"
+        },
+        {
+          "type": "narration",
+          "text": "其中一張照片背面寫著：「那天真的很好笑。」"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "這張照片……為什麼這麼熟悉？"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "我好像在哪裡看過。"
+        },
+        {
+          "type": "narration",
+          "text": "玩家重新檢查 MSN 對話。"
+        },
+        {
+          "type": "system",
+          "text": "照片最初由主角帳號傳送。"
+        },
+        {
+          "type": "system",
+          "text": "其他同學繼續轉傳。"
+        },
+        {
+          "type": "system",
+          "text": "有人附上嘲諷文字。"
+        },
+        {
+          "type": "system",
+          "text": "周予謙曾參與對話，卻沒有阻止。"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "原來是我傳出去的。"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "我一直記得那天大家都在笑。"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "可是我怎麼會忘記，是我先把照片傳給他們的？"
+        },
+        {
+          "type": "system",
+          "text": "簡以安日記・第三部分"
+        },
+        {
+          "type": "diary",
+          "text": "我不知道那個人為什麼要這樣做。"
+        },
+        {
+          "type": "diary",
+          "text": "以前我以為，只要我們還是朋友，那個人就不會跟其他人一樣。"
+        },
+        {
+          "type": "diary",
+          "text": "可是照片是那個人拍的。"
+        },
+        {
+          "type": "diary",
+          "text": "我看見那個人把照片傳出去，也看見其他人開始笑。"
+        },
+        {
+          "type": "diary",
+          "text": "後來我再也不知道該怎麼跟那個人說話了。"
+        },
+        {
+          "type": "diary",
+          "text": "我不知道那個人是真的忘記了，還是根本不想承認。"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "我記得她。"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "我記得她曾經坐在教室靠窗的位置，也記得她不太喜歡別人碰她的東西。"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "可是我一直以為，自己只是跟著大家一起笑。"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "原來我一直記得她。"
+        },
+        {
+          "type": "inner",
+          "speaker": "主角",
+          "text": "只是我從來沒有記得，自己對她做過什麼。"
+        }
+      ]
+    },
+    {
+      "id": "ruoqing_reveal",
+      "title": "簡若晴揭露計畫",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "簡若晴出現在廣播室。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "你們終於想起來了。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "玩家",
+          "text": "這一切都是你安排的？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "是。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "那封信是我寄的。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我用姊姊的名字，把你們一個一個找回來。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我知道你們看到那個名字，就會想起二十年前的事情。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "玩家",
+          "text": "你為什麼要這麼做？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "因為我想知道，當年到底發生了什麼。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "姊姊留下很多資料，也留下了很多沒有完成的事情。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我知道她曾經向老師求助，也知道她想把那些照片和錄音公開。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "可是她最後消失了。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "這麼多年，沒有人真正告訴我她去了哪裡。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "玩家",
+          "text": "所以你讓我們重新經歷這一切？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我想讓你們自己找到答案。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我也想知道，如果你們再次面對這些事情，會不會和二十年前一樣，繼續假裝什麼都沒有發生。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我知道這樣做很自私。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "可是我不想再讓姊姊的事情，就這樣被拆除、被遺忘。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "玩家",
+          "text": "那社長倒下、廣播異常，也是你安排的？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "社長知道其中一部分。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我請他幫忙安排廣播，也讓他假裝發生意外。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我想看看你們會怎麼反應。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "但後來發生的事情，有些連我也不知道。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "玩家",
+          "text": "你知道姊姊最後去了哪裡嗎？"
+        },
+        {
+          "type": "narration",
+          "text": "簡若晴沉默。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "不知道。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我一直以為，只要找到足夠多的資料，就能知道她最後去了哪裡。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "可是到現在，我還是沒有答案。"
+        }
+      ]
+    },
+    {
+      "id": "ending_a_1",
+      "title": "空無一人的廣播室",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "玩家選擇留下道歉錄音。主角坐在廣播室前，打開麥克風。外面的雨聲逐漸變小。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "主角",
+          "text": "簡以安，如果妳還能聽見……"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "主角",
+          "text": "對不起。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "主角",
+          "text": "我以前一直以為自己沒有做什麼。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "主角",
+          "text": "可是現在我想起來了。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "主角",
+          "text": "我不知道妳去了哪裡，也不知道這句話還有沒有機會讓妳聽見。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "主角",
+          "text": "但我欠妳一個道歉。"
+        },
+        {
+          "type": "narration",
+          "text": "主角按下停止鍵。畫面停留在空無一人的廣播室。"
+        }
+      ]
+    },
+    {
+      "id": "ending_a_2",
+      "title": "無人回應",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "簡若晴站在門口。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "你真的覺得，她還聽得到嗎？"
+        },
+        {
+          "type": "narration",
+          "text": "主角沒有回答。簡若晴看著桌上的錄音設備。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我也不知道。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "我只希望，她曾經留下的東西，至少有人願意記得。"
+        },
+        {
+          "type": "narration",
+          "text": "兩人離開廣播室。畫面逐漸變暗。"
+        }
+      ]
+    },
+    {
+      "id": "ending_a_3",
+      "title": "最後的異常廣播",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "突然，廣播設備自行亮起。原本已經停止的錄音設備傳出雜訊。接著，一道模糊的聲音響起："
+        },
+        {
+          "type": "dialogue",
+          "speaker": "不明聲音",
+          "text": "……你們還記得我嗎？"
+        },
+        {
+          "type": "narration",
+          "text": "簡若晴停下腳步。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "簡若晴",
+          "text": "……這段聲音，不是我放的。"
+        },
+        {
+          "type": "narration",
+          "text": "畫面切回廣播室。麥克風前空無一人。設備指示燈閃爍幾次後，整棟舊校舍再次陷入黑暗。"
+        },
+        {
+          "type": "narration",
+          "text": "故事結束。"
+        }
+      ]
+    }
+  ]
+}

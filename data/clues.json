@@ -1,0 +1,460 @@
+[
+  {
+    "id": "CLUE_KEY_LOG_2026",
+    "name": "鑰匙借用紀錄",
+    "year": 2026,
+    "display_year": 2026,
+    "location": "校工工具間",
+    "text": "一本舊的鑰匙借用簿，最新一筆是今晚約 19:00，用途寫著「舊校舍展覽資料整理」，借用人欄簽著周予謙，旁邊註記由老陳協助開門。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_TAPE_01_2006",
+    "name": "錄音帶 01",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "校工工具間",
+    "text": "鐵櫃深處放著一卷發黃的錄音帶，標籤上寫著「01」。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_PATROL_2006",
+    "name": "2006 年巡查表",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "校工工具間",
+    "text": "二十年前的巡查紀錄，其中幾行被人用筆塗改過，看不清楚當晚的時間。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_FOOTPRINT_2026",
+    "name": "鞋印與水痕",
+    "year": 2026,
+    "display_year": 2026,
+    "location": "舊校舍走廊",
+    "text": "走廊地面有濕鞋印和水痕，從門口延伸到廣播室方向，看不出是誰留下的。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_RADIO_LOG_2006",
+    "name": "廣播室手寫值班本",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "廣播室",
+    "text": "一本手寫的廣播室值班本。二十年前失蹤當晚的那一頁，約 20:30 有人手寫備註「訊號中斷」，後續紀錄空白。是紙本值班本，不是電子設備紀錄。無法確認是誰關閉設備。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_RADIO_BACKUP_2006",
+    "name": "廣播備份音檔",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "廣播室",
+    "text": "保存在舊電腦備份中的殘缺音檔，是簡以安當年準備公開的廣播內容，聲音斷斷續續，無法完整播放。",
+    "hidden": false,
+    "acquire": {
+      "type": "action",
+      "action": "use_laptop",
+      "location": "廣播室"
+    }
+  },
+  {
+    "id": "CLUE_REPORTER_MAIL_2006",
+    "name": "記者聯絡郵件",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "廣播室",
+    "text": "簡以安當年寄給地方報社記者的信件，表示有霸凌資料要提供。無法確認對方是否收到附件或成功開啟。",
+    "hidden": true,
+    "acquire": {
+      "type": "auto",
+      "clues": [
+        "CLUE_RADIO_BACKUP_2006"
+      ]
+    }
+  },
+  {
+    "id": "CLUE_RADIO_PLAN_2026",
+    "name": "廣播社安排紀錄",
+    "year": 2026,
+    "display_year": 2026,
+    "location": "廣播室",
+    "text": "由許承皓保管的今晚設備安排紀錄，記載設備測試、音效播放與部分廣播安排。這是 2026 年的文件，與二十年前的廣播資料完全不同。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_RADIO_ANOMALY_2026",
+    "name": "廣播室異常線路與預錄音效檔",
+    "year": 2026,
+    "display_year": 2026,
+    "location": "廣播室",
+    "text": "廣播室的部分線路被人重新接過，展覽用筆記型電腦的資料夾裡，有一段預錄好的異常音效檔。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_NOTES_RUOQING_2026",
+    "name": "調查筆記",
+    "year": 2026,
+    "display_year": 2026,
+    "location": "廣播室",
+    "text": "一本筆記，記載整理舊資料的進度、部分人物聯絡方式，以及對二十年前事件的疑問。筆跡工整，但沒有署名。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_LETTER_LIST_2026",
+    "name": "寄信名單與郵寄收據",
+    "year": 2026,
+    "display_year": 2026,
+    "location": "廣播室",
+    "text": "一份列出數人姓名的名單，旁邊附著郵寄收據。收據上的寄件人欄位已塗黑，或只留下郵局戳記，看不出是誰寄的。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_YEARBOOK_MISSING_2006",
+    "name": "畢業紀念冊缺頁",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "三年二班教室",
+    "text": "一本畢業紀念冊，有幾頁明顯被撕去，邊緣留有撕口痕跡。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_CLASS_ROSTER_2006",
+    "name": "班級通訊錄",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "三年二班教室",
+    "text": "收在畢業紀念冊中的班級通訊錄頁，列有姓名與 MSN 帳號的對應資料。",
+    "hidden": true,
+    "acquire": {
+      "type": "auto",
+      "completed_stages": [
+        [
+          "zhou_yuqian",
+          2
+        ]
+      ]
+    },
+    "unlock_notice": "你發現紀念冊裡還夾著一份班級通訊錄，上面有每個人的 MSN 帳號。"
+  },
+  {
+    "id": "CLUE_BULLY_PHOTO_2006",
+    "name": "教室的霸凌照片",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "三年二班教室",
+    "text": "幾張沖印的照片，畫面是簡以安遭受同學排擠的情況，放在教室角落。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_MSN_ANON_2006",
+    "name": "MSN 匿名對話紀錄",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "三年二班教室",
+    "text": "一段 2006 年的多人 MSN 對話，傳送者只顯示當年的暱稱（例如「雨天不帶傘」），無法直接得知真實姓名。其中有一張照片被傳送，其他人附上嘲諷文字。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_MSN_IDENTITY_2006",
+    "name": "MSN 帳號關聯資料",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "三年二班教室",
+    "text": "你重新檢查了那份 MSN 紀錄，發現其中一個熟悉的暱稱，似乎曾經出現在自己的舊資料中。（主角內心：「這個暱稱……好像在哪裡看過。」）",
+    "hidden": true,
+    "acquire": {
+      "type": "auto",
+      "clues": [
+        "CLUE_CLASS_ROSTER_2006"
+      ],
+      "completed_stages": [
+        [
+          "zhou_yuqian",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "CLUE_GRAFFITI_2006",
+    "name": "課桌塗鴉",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "三年二班教室",
+    "text": "課桌上有幾行刻字或鉛筆塗鴉，內容是針對某人的嘲諷文字。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_SEATING_2006",
+    "name": "座位表",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "三年二班教室",
+    "text": "當年的座位表，可以確認部分同學當年的位置關係。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_STUDENT_ID_2006",
+    "name": "簡以安學生證",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教室外置物櫃",
+    "text": "置物櫃裡放著一張舊學生證，上面的照片和姓名是簡以安。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_UNSENT_LETTER_2006",
+    "name": "未寄出信",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教室外置物櫃",
+    "text": "一封沒有寄出的信，字跡是簡以安的。信中描述當時的心情，卻不知道該寄給誰。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_BAG_2026",
+    "name": "舊資料袋",
+    "year": 2026,
+    "display_year": "不明",
+    "location": "教室外置物櫃",
+    "text": "置物櫃裡放著一只資料袋，裡面整理了多份舊資料，包括日記、記者聯絡資訊的手寫副本與照片整理紀錄，還有一些用筆做的標記。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_DIARY_1_2006",
+    "name": "日記第一部分",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教室外置物櫃",
+    "text": "「最近班上的人越來越過分了。他們把我的東西藏起來，還在背後說一些很難聽的話。我不知道自己到底做錯了什麼。」",
+    "hidden": false,
+    "acquire": {
+      "type": "auto",
+      "clues": [
+        "CLUE_BAG_2026"
+      ]
+    }
+  },
+  {
+    "id": "CLUE_DIARY_2_2006",
+    "name": "日記第二部分",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教室外置物櫃",
+    "text": "「我已經找老師談過了。老師說會幫忙處理，可是後來大家還是跟以前一樣。我不知道還能找誰幫忙。」",
+    "hidden": true,
+    "acquire": {
+      "type": "auto",
+      "clues": [
+        "CLUE_BAG_2026",
+        "CLUE_COUNSELING_2006"
+      ]
+    }
+  },
+  {
+    "id": "CLUE_DIARY_3_2006",
+    "name": "日記第三部分",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教室外置物櫃",
+    "text": "「我不知道那個人為什麼要這樣做。以前我以為，只要我們還是朋友，那個人就不會跟其他人一樣。可是照片是那個人拍的。我看見那個人把照片傳出去，也看見其他人開始笑。後來我再也不知道該怎麼跟那個人說話了。我不知道那個人是真的忘記了，還是根本不想承認。」",
+    "hidden": true,
+    "acquire": {
+      "type": "auto",
+      "clues": [
+        "CLUE_BAG_2026",
+        "CLUE_SD_CARD_2006"
+      ],
+      "completed_stages": [
+        [
+          "zhou_yuqian",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "CLUE_COUNSELING_2006",
+    "name": "學生輔導紀錄",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教務處",
+    "text": "學生輔導紀錄，記載有學生反映班上情況，但處理結果欄只寫「已關注」，未見正式處置。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_TEACHER_RECORD_2006",
+    "name": "教師處理紀錄",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教務處",
+    "text": "班導處理學生事件的內部紀錄，記載事件被定性為「普通同學衝突」，不擴大處理。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_BULLY_PHOTO_COPY_2006",
+    "name": "霸凌照片影本",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教務處",
+    "text": "教務處存放的霸凌照片影本，與教室裡發現的照片可相互佐證。這份影本證明林雅雯當年看過這些照片。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_SCHEDULE_2006",
+    "name": "主任行程表",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教務處",
+    "text": "林雅雯當年的行程紀錄，可以還原失蹤當晚她的行蹤，包含約 19:40 與簡以安談話的紀錄。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_HIDDEN_NOTE_2006",
+    "name": "隱藏便條",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "教務處",
+    "text": "一張夾在文件中的手寫便條，內容提示林雅雯知道簡以安仍想公開資料，但選擇繼續壓下去。",
+    "hidden": true,
+    "acquire": {
+      "type": "auto",
+      "completed_stages": [
+        [
+          "lin_yawen",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "CLUE_CHEN_NOTE_2006",
+    "name": "老陳便條",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "校工工具間",
+    "text": "一張老陳留下的手寫便條：「那天的事情，我不應該假裝沒聽見。」",
+    "hidden": true,
+    "acquire": {
+      "type": "auto",
+      "completed_stages": [
+        [
+          "lao_chen",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "CLUE_SD_CARD_2006",
+    "name": "SD 記憶卡",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "舊校舍走廊",
+    "text": "走廊角落發現一張小型記憶卡，裡面保存著當年霸凌照片的數位副本。記憶卡只能證明照片曾被保存，無法單獨確認拍攝者身分。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_DEMOLISH_2026",
+    "name": "拆除公告",
+    "year": 2026,
+    "display_year": 2026,
+    "location": "舊校舍走廊",
+    "text": "貼在走廊牆上的公告，說明舊校舍將在近期拆除。看來能調查的時間不多了。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_GATE_PHOTO_2006",
+    "name": "校門口模糊照片",
+    "year": 2006,
+    "display_year": 2006,
+    "location": "舊校舍走廊",
+    "text": "一張當年約 20:30 拍到的照片，畫面中有一個穿著制服的人影。距離太遠，雨勢又大，無法確認身分，也無法確認是進入還是離開。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  },
+  {
+    "id": "CLUE_PAPERBAG_NOTE",
+    "name": "紙袋內側字跡",
+    "year": "不明",
+    "display_year": "不明",
+    "location": "舊校舍走廊",
+    "text": "一只舊紙袋，內側寫著一行字：「如果有人回來，至少要讓他們記得自己做過什麼。」看不出是誰寫的，也看不出是什麼時候寫的。",
+    "hidden": false,
+    "acquire": {
+      "type": "enter_location"
+    }
+  }
+]

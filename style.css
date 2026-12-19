@@ -1,0 +1,526 @@
+/* 《你還記得我嗎？》暗色復古底片氣氛樣式表（純離線系統字體） */
+
+:root,
+.gradio-container,
+.dark .gradio-container {
+  --body-background-fill: #15161a;
+  --background-fill-primary: #1b1d23;
+  --background-fill-secondary: #1b1d23;
+  --panel-background-fill: #1b1d23;
+  --block-background-fill: #1b1d23;
+  --block-border-color: #2f333d;
+  --border-color-primary: #2f333d;
+  --body-text-color: #e6e1d6;
+  --body-text-color-subdued: #a6a095;
+  --block-label-text-color: #c9c2b2;
+  --block-label-background-fill: #22252d;
+  --input-background-fill: #22252d;
+  --checkbox-background-color: #22252d;
+  --checkbox-border-color: #464b59;
+  --button-primary-background-fill: #8c3b2e;
+  --button-primary-background-fill-hover: #a64636;
+  --button-primary-text-color: #fff6ea;
+  --button-secondary-background-fill: #252830;
+  --button-secondary-background-fill-hover: #323642;
+  --button-secondary-text-color: #e6e1d6;
+  --color-accent: #8c3b2e;
+  --color-accent-soft: #4a2f2a;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+}
+
+/* 全域背景與邊緣極淡暈影 */
+html,
+body {
+  background-color: #15161a !important;
+  color: #e6e1d6 !important;
+  font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 40%, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
+  z-index: 9999;
+}
+
+.gradio-container {
+  background: #15161a !important;
+  color: #e6e1d6 !important;
+  max-width: 1680px !important;
+  margin: 0 auto !important;
+  padding: 10px 18px 24px !important;
+  font-size: 17px !important;
+}
+
+/* 隱藏 <style> 產生的空白膠囊區塊與頁尾 */
+.hidden-style-block {
+  display: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+footer {
+  display: none !important;
+}
+
+/* 暗色捲軸 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #15161a;
+}
+::-webkit-scrollbar-thumb {
+  background: #343842;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4b505e;
+}
+
+/* 統一各區塊底色與邊框 */
+.gradio-container .block,
+.gradio-container .gr-group,
+.gradio-container .group,
+.gradio-container .panel,
+.gradio-container .form {
+  background: #1b1d23 !important;
+  border-color: #2f333d !important;
+  border-radius: 8px !important;
+}
+
+/* 清除 Chatbot / Accordion / CheckboxGroup 預設白底標籤 */
+.gradio-container .label-wrap,
+.gradio-container [data-testid="block-label"],
+.gradio-container .block-label {
+  background: #22252d !important;
+  color: #d7c9a8 !important;
+  border-color: #2f333d !important;
+}
+
+.gradio-container .label-wrap span,
+.gradio-container [data-testid="block-label"] span {
+  color: #d7c9a8 !important;
+}
+
+/* 標題與襯線字體 */
+.gradio-container h1,
+.gradio-container h2,
+.gradio-container h3 {
+  font-family: "Songti TC", "Noto Serif TC", "PMingLiU", serif;
+  letter-spacing: 0.06em;
+  color: #efe8d8;
+}
+
+.gradio-container h3 {
+  color: #d7c9a8;
+  border-bottom: 1px solid #2f333d;
+  padding-bottom: 6px;
+  margin-top: 8px;
+}
+
+/* 標題極慢微閃爍（尊重 prefers-reduced-motion） */
+@keyframes subtle-flicker {
+  0%, 92%, 100% { opacity: 1; }
+  94% { opacity: 0.86; }
+  96% { opacity: 0.98; }
+  98% { opacity: 0.89; }
+}
+
+.game-title-flicker h1,
+.game-title-flicker h2 {
+  animation: subtle-flicker 9s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-title-flicker h1,
+  .game-title-flicker h2 {
+    animation: none !important;
+  }
+}
+
+.gradio-container .prose {
+  overflow: visible !important;
+  color: #e6e1d6 !important;
+  font-size: 17px !important;
+}
+
+.gradio-container .prose p,
+.gradio-container .prose li {
+  font-size: 17px !important;
+  line-height: 1.85 !important;
+}
+
+.gradio-container blockquote {
+  border-left: 3px solid #8c3b2e;
+  background: #22252d;
+  padding: 8px 12px;
+  margin: 10px 0;
+  border-radius: 0 6px 6px 0;
+}
+
+/* 頂部細長狀態列 */
+.top-bar {
+  background: #1b1d23 !important;
+  border: 1px solid #2f333d !important;
+  border-radius: 8px !important;
+  padding: 8px 14px !important;
+  margin-bottom: 10px !important;
+  align-items: center !important;
+}
+
+.top-bar h2 {
+  margin: 0 !important;
+  font-size: 1.15rem !important;
+}
+
+/* 閱讀頁（開始、開場、劇情、結束） */
+.reading-page {
+  max-width: 720px !important;
+  margin: 24px auto !important;
+  padding: 28px 30px !important;
+  background: #1b1d23 !important;
+  border: 1px solid #2f333d !important;
+  border-radius: 10px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.reading-page .prose,
+.reading-page .prose p {
+  font-family: "Songti TC", "Noto Serif TC", "PMingLiU", serif;
+  font-size: 1.12rem !important;
+  line-height: 1.95 !important;
+}
+
+.reading-page .continue-wide {
+  width: 100% !important;
+  margin-top: 18px !important;
+  padding: 12px 18px !important;
+  font-size: 1.05rem !important;
+}
+
+/* 開場信：紙張質感卡片 */
+.letter-card {
+  background: #f3ede0 !important;
+  color: #2a241e !important;
+  border: 1px solid #cfc4ae !important;
+  border-radius: 6px !important;
+  padding: 22px 26px !important;
+  margin: 12px 0 20px !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  font-family: "Songti TC", "Noto Serif TC", "PMingLiU", serif;
+  font-size: 1.08rem;
+  line-height: 1.95;
+}
+
+.letter-card p {
+  color: #2a241e !important;
+  margin: 0 0 10px 0 !important;
+}
+
+.letter-card p:last-child {
+  margin-bottom: 0 !important;
+  text-align: right;
+}
+
+/* 劇情各種句型 */
+.beat-narration {
+  font-style: italic;
+  color: #ded8ca;
+  margin: 10px 0;
+}
+
+.beat-dialogue {
+  margin: 12px 0;
+  color: #f3eee3;
+}
+
+.beat-speaker {
+  display: inline-block;
+  background: #2c2220;
+  color: #e8b8a8;
+  border: 1px solid #6b3329;
+  border-radius: 4px;
+  padding: 1px 8px;
+  margin-right: 6px;
+  font-size: 0.92rem;
+  font-style: normal;
+}
+
+.beat-inner {
+  color: #b7b1a4;
+  margin: 10px 0;
+  padding-left: 10px;
+  border-left: 2px solid #3c414e;
+}
+
+.beat-system {
+  border-left: 3px solid #8c3b2e;
+  background: #21242b;
+  padding: 8px 14px;
+  margin: 12px 0;
+  color: #d7c9a8;
+  font-size: 0.98rem;
+}
+
+.scene-scroll-box {
+  height: 60vh !important;
+  min-height: 360px !important;
+  max-height: 60vh !important;
+  overflow-y: auto !important;
+  padding: 16px 20px !important;
+  border: 1px solid #2f333d !important;
+  border-radius: 8px !important;
+  background: #16181e !important;
+}
+
+.beat-diary {
+  background: #f3ede0 !important;
+  color: #2a241e !important;
+  border: 1px solid #cfc4ae !important;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin: 14px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.beat-diary *,
+.beat-diary p,
+.beat-diary em,
+.beat-diary span,
+.beat-diary b,
+.beat-diary strong {
+  color: #2a241e !important;
+}
+
+/* 舞台場景卡片 */
+.scene-card .prose p {
+  font-family: "Songti TC", "Noto Serif TC", "PMingLiU", serif;
+  font-size: 1.04rem;
+  line-height: 1.9;
+}
+
+/* 對話泡泡 */
+.gradio-container [data-testid="user"],
+.gradio-container .message.user {
+  background: #4a2f2a !important;
+  color: #f4ebe0 !important;
+  border-color: #6b3d35 !important;
+}
+
+.gradio-container [data-testid="bot"],
+.gradio-container .message.bot {
+  background: #23262f !important;
+  color: #e6e1d6 !important;
+  border-color: #343842 !important;
+}
+
+/* 分頁（Tabs）暗色化 */
+.gradio-container .tab-nav {
+  border-bottom: 1px solid #2f333d !important;
+  background: #1b1d23 !important;
+}
+
+.gradio-container .tab-nav button {
+  color: #a6a095 !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 8px 12px !important;
+}
+
+.gradio-container .tab-nav button.selected {
+  color: #fff6ea !important;
+  border-bottom: 2px solid #8c3b2e !important;
+  font-weight: 600 !important;
+}
+
+/* 按鈕層次：主要、次要、低調與選中狀態 */
+.gradio-container button.primary {
+  background: #8c3b2e !important;
+  color: #fff6ea !important;
+  border: 1px solid #b5533f !important;
+  border-left: 4px solid #e6a293 !important;
+}
+
+.gradio-container button.primary:hover {
+  background: #a64636 !important;
+}
+
+.gradio-container button.secondary {
+  background: #252830 !important;
+  color: #e6e1d6 !important;
+  border: 1px solid #343842 !important;
+}
+
+.gradio-container button.secondary:hover {
+  background: #323642 !important;
+}
+
+.loc-btn,
+.char-btn,
+.theme-btn {
+  min-width: 0 !important;
+  white-space: normal !important;
+  line-height: 1.35 !important;
+  padding: 10px 8px !important;
+}
+
+.q-btn {
+  text-align: left !important;
+  justify-content: flex-start !important;
+  white-space: normal !important;
+  height: auto !important;
+  padding: 11px 14px !important;
+  margin-bottom: 8px !important;
+  line-height: 1.5 !important;
+  width: 100% !important;
+}
+
+/* 線索卡片（預設收合，點開顯示內容） */
+.clue-card {
+  background: #22252d;
+  border: 1px solid #343842;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+}
+
+.clue-card-title {
+  cursor: pointer;
+  font-weight: 600;
+  color: #efe8d8;
+  line-height: 1.5;
+}
+
+.clue-card-body {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #2f333d;
+  color: #ded8ca;
+  line-height: 1.75;
+}
+
+/* 自由詢問區塊間距 */
+.ask-section {
+  margin-top: 14px !important;
+  padding: 12px 14px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ask-section button {
+  margin-top: 6px !important;
+}
+
+/* 評論員檢查紀錄：自動換行不水平溢出 */
+.ai-log,
+.ai-log .prose,
+.ai-log .prose *,
+.ai-log pre,
+.ai-log code {
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+/* 開發測試工具：低調縮小 */
+.dev-tools {
+  margin-top: 16px !important;
+  opacity: 0.72;
+  font-size: 0.85rem !important;
+}
+
+.dev-tools .prose p {
+  font-size: 0.85rem !important;
+  color: #8c877c !important;
+}
+
+/* 手機寬度（約 390px）自動堆疊不溢出 */
+@media (max-width: 768px) {
+  .gradio-container {
+    padding: 8px 10px 20px !important;
+  }
+  .top-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+  }
+  .top-bar > * {
+    width: 100% !important;
+    min-width: 100% !important;
+  }
+  .reading-page {
+    padding: 18px 16px !important;
+    margin: 10px auto !important;
+  }
+  .stage-col,
+  .sidebar-col {
+    min-width: 100% !important;
+    width: 100% !important;
+  }
+  .loc-btn,
+  .char-btn,
+  .theme-btn {
+    font-size: 0.9rem !important;
+    padding: 8px 6px !important;
+  }
+}
+
+
+/* ───── 固定版面：不管內容長短，每個區塊的位置與大小都不變 ───── */
+.main-row {
+  align-items: flex-start !important;
+}
+
+/* 「目前場景」卡片：固定高度，內容太長就在卡片內捲動 */
+.scene-card {
+  height: 250px !important;
+  min-height: 250px !important;
+  max-height: 250px !important;
+  overflow-y: auto !important;
+}
+
+/* 對話紀錄：固定高度（內部另有捲動） */
+.stage-col [data-testid="chatbot"],
+.stage-col .bubble-wrap {
+  min-height: 360px;
+}
+
+/* 問題按鈕＋自由詢問：固定高度的捲動區，問題多或少都不會推動其他區塊 */
+.q-area {
+  height: 380px !important;
+  min-height: 380px !important;
+  max-height: 380px !important;
+  overflow-y: auto !important;
+  flex-wrap: nowrap !important;
+}
+
+/* 右側分頁內容：固定高度，線索多或少都不會讓整欄忽長忽短 */
+.sidebar-col [role="tabpanel"],
+.sidebar-col .tabitem {
+  height: 760px !important;
+  max-height: 760px !important;
+  overflow-y: auto !important;
+}
+
+/* 手機寬度不套用固定高度，避免被切掉 */
+@media (max-width: 768px) {
+  .scene-card,
+  .q-area,
+  .sidebar-col [role="tabpanel"],
+  .sidebar-col .tabitem {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+  }
+}

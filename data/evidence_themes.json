@@ -1,0 +1,93 @@
+{
+  "_說明": "required_clues：必選；allowed_extra_clues：選了也算對；其他線索選了算錯。required_testimonies：需先問完某角色某階段的 3 題才能整理這個主題。",
+  "themes": [
+    {
+      "id": "bullying",
+      "name": "霸凌事件",
+      "required_clues": [
+        "CLUE_DIARY_1_2006",
+        "CLUE_TAPE_01_2006",
+        "CLUE_BULLY_PHOTO_2006",
+        "CLUE_MSN_ANON_2006"
+      ],
+      "allowed_extra_clues": [
+        "CLUE_GRAFFITI_2006",
+        "CLUE_DIARY_2_2006",
+        "CLUE_BULLY_PHOTO_COPY_2006"
+      ],
+      "required_testimonies": [],
+      "requires_themes": []
+    },
+    {
+      "id": "school_coverup",
+      "name": "校方隱瞞",
+      "required_clues": [
+        "CLUE_COUNSELING_2006",
+        "CLUE_TEACHER_RECORD_2006",
+        "CLUE_SCHEDULE_2006"
+      ],
+      "allowed_extra_clues": [
+        "CLUE_BULLY_PHOTO_COPY_2006",
+        "CLUE_HIDDEN_NOTE_2006",
+        "CLUE_YEARBOOK_MISSING_2006",
+        "CLUE_DIARY_2_2006"
+      ],
+      "required_testimonies": [
+        {
+          "character": "zhou_yuqian",
+          "stage": 2,
+          "label": "周予謙證詞（第 2 階段：承認紀念冊頁面被撤下）"
+        }
+      ],
+      "requires_themes": []
+    },
+    {
+      "id": "night_of_disappearance",
+      "name": "失蹤當晚",
+      "required_clues": [
+        "CLUE_RADIO_LOG_2006",
+        "CLUE_RADIO_BACKUP_2006",
+        "CLUE_PATROL_2006",
+        "CLUE_GATE_PHOTO_2006"
+      ],
+      "allowed_extra_clues": [
+        "CLUE_REPORTER_MAIL_2006",
+        "CLUE_CHEN_NOTE_2006"
+      ],
+      "required_testimonies": [
+        {
+          "character": "xu_jiayun",
+          "stage": 3,
+          "label": "許佳芸目擊證詞（第 3 階段）"
+        }
+      ],
+      "requires_themes": []
+    },
+    {
+      "id": "protagonist_memory",
+      "name": "主角的記憶",
+      "required_clues": [
+        "CLUE_SD_CARD_2006",
+        "CLUE_MSN_IDENTITY_2006",
+        "CLUE_DIARY_3_2006",
+        "CLUE_BULLY_PHOTO_2006"
+      ],
+      "allowed_extra_clues": [
+        "CLUE_MSN_ANON_2006",
+        "CLUE_CLASS_ROSTER_2006"
+      ],
+      "required_testimonies": [
+        {
+          "character": "zhou_yuqian",
+          "stage": 3,
+          "label": "周予謙證詞（第 3 階段：坦白照片來源）"
+        }
+      ],
+      "requires_themes": [
+        "bullying",
+        "school_coverup",
+        "night_of_disappearance"
+      ]
+    }
+  ]
+}

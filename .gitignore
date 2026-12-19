@@ -1,0 +1,17 @@
+# 金鑰與環境設定（絕對不要上傳）
+.env
+*.key
+*.pem
+
+# Python 暫存
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系統檔
+.DS_Store
+
+# 生成的原始大圖（遊戲只用 assets/images 內縮小後的 .jpg）
+生成原圖/
+*.jpeg
