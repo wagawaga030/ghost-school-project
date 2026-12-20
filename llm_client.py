@@ -14,7 +14,7 @@ from __future__ import annotations
 import os
 from typing import Callable
 
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 
 def get_llm() -> Callable[..., str] | None:
